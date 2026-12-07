@@ -37,7 +37,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'angular', name: 'Angular', logo: 'logos/angular.svg', description: 'Front-end framework',
         usage: 'Builds the app screens and keeps the navigation, theme, and API status in sync with application state.',
-        version: 'Angular 21.2',
+        version: 'Angular 22.2',
         summary: 'Angular is Google\'s open-source framework for building web applications in TypeScript, with everything a large app needs (components, routing, forms, HTTP and testing) designed to work together.',
         highlights: [
           { title: 'Batteries included', detail: 'Routing, forms, an HTTP client, internationalization and testing tools ship with the framework, so there is one well-supported way to do each.' },
@@ -51,7 +51,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'angular-material', name: 'Angular Material', logo: 'logos/angularmaterial.svg', description: 'Material Design 3 components and theming',
         usage: 'Provides the toolbar, navigation drawer, dialogs, cards, buttons, and theme-aware controls; its theme-color schematic generated the palettes from the single #3F51B5 indigo.',
-        version: 'Angular Material 21.2',
+        version: 'Angular Material 22.2',
         summary: 'Angular Material is the Angular team\'s library of UI components that implement Google\'s Material Design, built and released alongside the framework itself.',
         highlights: [
           { title: 'Ready-made components', detail: 'Buttons, cards, tabs, dialogs, menus, form fields, tables and more, all consistent with each other and with Material Design.' },
@@ -64,7 +64,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'angular-cdk', name: 'Angular CDK', logo: 'logos/angularmaterial.svg', description: 'Component Dev Kit behavior primitives',
         usage: 'Watches screen-size breakpoints so the navigation drawer docks on wide screens and overlays on narrow ones.',
-        version: 'Angular CDK 21.2',
+        version: 'Angular CDK 22.2',
         summary: 'The Component Dev Kit is the unstyled foundation under Angular Material: tested behaviour without any look, for building components of your own.',
         highlights: [
           { title: 'Behaviour without styling', detail: 'Use the same building blocks as Angular Material while keeping complete control over how things look.' },
@@ -77,7 +77,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'angular-signals', name: 'Angular Signals', logo: 'logos/angular.svg', description: 'Reactive application state',
         usage: 'Hold the theme brightness, selected tab, drawer state, and API status, so the screens update automatically whenever any of them change.',
-        version: 'Angular 21.2',
+        version: 'Angular 22.2',
         summary: 'A signal is a value that tells Angular when it changes. Templates and computed values that read a signal update automatically, and only where needed.',
         highlights: [
           { title: 'Simple to read and write', detail: 'Call a signal to read it, and set or update it to change it; no subscriptions to manage or clean up.' },
@@ -91,7 +91,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'typescript', name: 'TypeScript', logo: 'logos/typescript.svg', description: 'Typed application code',
         usage: 'Defines types for the technology cards and services so mistakes can be caught during development.',
-        version: 'TypeScript 5.9',
+        version: 'TypeScript 6.0',
         summary: 'TypeScript is JavaScript with types. Microsoft\'s open-source language checks code as you write it, then compiles to plain JavaScript that runs anywhere.',
         highlights: [
           { title: 'Catches mistakes early', detail: 'Typos, missing properties and wrong arguments show up in the editor, long before anyone loads the page.' },
@@ -118,7 +118,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'sass', name: 'Sass', logo: 'logos/sass.svg', description: 'Theme and component styling',
         usage: 'Styles the responsive layout and generates colors for the adjustable light-to-dark theme.',
-        version: 'Dart Sass 1.97',
+        version: 'Dart Sass 1.104',
         summary: 'Sass is a stylesheet language that compiles to CSS, adding variables, functions, mixins and modules that keep large stylesheets organized.',
         highlights: [
           { title: 'Reusable styles', detail: 'Mixins and functions package up patterns once, like Angular Material\'s mat.theme that this site uses for its whole theme.' },
@@ -172,7 +172,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'angular-cli', name: 'Angular CLI', logo: 'logos/angular.svg', description: 'Front-end build and dev server',
         usage: 'Builds the production bundle with esbuild, runs the tests, and serves the app locally through a Vite dev server with a proxy to the API.',
-        version: 'Angular CLI 21.2',
+        version: 'Angular CLI 22.2',
         summary: 'The Angular CLI is the command-line tool that creates, builds, serves, tests and updates Angular apps.',
         highlights: [
           { title: 'One tool for the whole workflow', detail: 'ng new, ng serve, ng build, ng test and ng generate cover everything from first file to production bundle.' },
@@ -186,7 +186,7 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
       {
         slug: 'nodejs-and-npm', name: 'Node.js & npm', logo: 'logos/nodejs.svg', description: 'JavaScript runtime and package manager',
         usage: 'Runs the Angular CLI and installs the front-end dependencies listed in package.json.',
-        version: 'Node.js 24 LTS',
+        version: 'Node.js 22 LTS in GitHub Actions',
         summary: 'Node.js runs JavaScript outside the browser, and npm, which comes with it, installs packages from the world\'s largest software registry.',
         highlights: [
           { title: 'Powers front-end tooling', detail: 'Build tools, dev servers and test runners, the Angular CLI among them, all run on Node.js.' },
@@ -368,6 +368,19 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
         learnMore: { label: 'Amazon Route 53 Developer Guide', url: 'https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html' },
       },
       {
+        slug: 'aws-cdk', name: 'AWS CDK', icon: 'account_tree', description: 'Infrastructure as code in TypeScript',
+        usage: 'Defines every AWS resource the site runs on in infra/, from the buckets, Lambda function and CloudFront distribution to the Route 53 records and the role GitHub Actions deploys with; scripts/provision.ps1 deploys it.',
+        version: 'aws-cdk-lib 2.275',
+        summary: 'The AWS Cloud Development Kit defines cloud infrastructure in a programming language such as TypeScript, and deploys it through AWS CloudFormation.',
+        highlights: [
+          { title: 'Real code, not templates', detail: 'Loops, conditions, functions and types describe infrastructure, with the editor checking it as you type.' },
+          { title: 'Sensible defaults', detail: 'High-level constructs bundle best practices, such as private buckets and least-privilege permissions, into a few lines.' },
+          { title: 'Safe, repeatable deploys', detail: 'CloudFormation applies each change as one set, and rolls it back if any step fails.' },
+          { title: 'See changes first', detail: 'cdk diff shows exactly which resources a deploy will add, change or replace before anything happens.' },
+        ],
+        learnMore: { label: 'AWS CDK Developer Guide', url: 'https://docs.aws.amazon.com/cdk/v2/guide/home.html' },
+      },
+      {
         slug: 'amazon-cloudwatch-logs', name: 'Amazon CloudWatch Logs', icon: 'receipt_long', description: 'API logging',
         usage: 'Collects the Lambda function\'s log output, for troubleshooting the API.',
         version: AWS_MANAGED,
@@ -388,13 +401,13 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
     technologies: [
       {
         slug: 'claude', name: 'Claude', icon: 'smart_toy', description: 'AI coding agent by Anthropic',
-        usage: 'Generated this application from the angular-app and spring-boot-app agents and templates provided by Adam Combs.',
+        usage: 'Built this site with Adam Combs, starting from the template-0 starter, and keeps it current using the angular-best-practices agent in .claude/agents.',
         version: 'Claude Opus 5.5 in Claude Code',
         summary: 'Claude is Anthropic\'s AI model, and Claude Code puts it to work as a coding agent that reads, writes, tests and ships code alongside a developer.',
         highlights: [
           { title: 'Works in the real project', detail: 'Claude Code reads the codebase, edits files and runs builds, tests and git, rather than only suggesting snippets.' },
           { title: 'Plans and follows through', detail: 'It breaks a request into steps, carries them out, checks the results and fixes what fails.' },
-          { title: 'Follows your conventions', detail: 'Agents, templates and project instructions teach it how a team builds things, which is how this site was generated.' },
+          { title: 'Follows your conventions', detail: 'Agents, templates and project instructions teach it how a team builds things, which is how this site keeps to one style.' },
           { title: 'You stay in control', detail: 'Changes and commands can require approval, and every change lands in git for review.' },
         ],
         learnMore: { label: 'Claude Code (Anthropic)', url: 'https://claude.com/claude-code' },
@@ -413,13 +426,26 @@ export const TECHNOLOGY_GROUPS: TechnologyGroup[] = [
         learnMore: { label: 'PowerShell documentation (Microsoft Learn)', url: 'https://learn.microsoft.com/powershell/scripting/overview' },
       },
       {
+        slug: 'github-actions', name: 'GitHub Actions', icon: 'rocket_launch', description: 'Continuous integration and deployment',
+        usage: 'Builds and tests the UI, the API and the infra code on every push and pull request, then deploys each passing push to main, signing in to AWS through OpenID Connect so no AWS keys are stored in GitHub.',
+        version: 'GitHub-hosted Ubuntu runners',
+        summary: 'GitHub Actions runs automated workflows, such as builds, tests and deployments, straight from a GitHub repository whenever code changes.',
+        highlights: [
+          { title: 'Lives with the code', detail: 'Workflows are YAML files in the repository, so changes to the pipeline are reviewed like any other code.' },
+          { title: 'Keyless cloud access', detail: 'OpenID Connect lets a workflow assume an AWS role for a few minutes, with no long-lived secrets to leak.' },
+          { title: 'Runs on every change', detail: 'Pushes and pull requests trigger builds and tests automatically, catching problems before they ship.' },
+          { title: 'Huge marketplace', detail: 'Ready-made actions set up Node.js, Java, caching and much more in a line or two.' },
+        ],
+        learnMore: { label: 'GitHub Actions documentation', url: 'https://docs.github.com/actions' },
+      },
+      {
         slug: 'aws-cli', name: 'AWS CLI', icon: 'keyboard', description: 'Command-line access to AWS',
-        usage: 'Runs the AWS steps in the setup and deploy scripts, from requesting the certificate and deploying the CDK stack to uploading the UI and publishing new Lambda versions.',
+        usage: 'Runs the AWS steps in scripts/provision.ps1, such as requesting the certificate and deploying the CDK stack, and in the GitHub Actions deploy, which uploads the UI and publishes each new Lambda version.',
         version: 'AWS CLI 2.38',
         summary: 'The AWS Command Line Interface controls every AWS service from a terminal or script.',
         highlights: [
           { title: 'Every service in one tool', detail: 'Hundreds of services share one consistent command structure, and new features arrive as they launch.' },
-          { title: 'Made for scripting', detail: 'JSON output and --query filters make results easy to use in scripts like this site\'s deploy steps.' },
+          { title: 'Made for scripting', detail: 'JSON output and --query filters make results easy to use in scripts like this site\'s setup and deploy steps.' },
           { title: 'Secure sign-in', detail: 'aws login and IAM Identity Center provide short-lived credentials instead of long-term keys.' },
           { title: 'Handy high-level commands', detail: 'Commands such as aws s3 sync upload a whole folder, like the built UI, in one line.' },
         ],

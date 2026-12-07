@@ -105,8 +105,8 @@ describe('App', () => {
       ['Angular', 'Angular Material', 'Angular CDK', 'Angular Signals', 'TypeScript', 'RxJS', 'Sass', 'SVG',
         'Material Icons & Lato', 'Vitest', 'Angular CLI', 'Node.js & npm'],
       ['Java', 'Spring Boot', 'Spring Boot Actuator', 'Swagger UI', 'JUnit', 'Maven', 'Spring Boot DevTools'],
-      ['AWS Lambda', 'Amazon CloudFront', 'Amazon S3', 'AWS Certificate Manager', 'Amazon Route 53', 'Amazon CloudWatch Logs'],
-      ['Claude', 'PowerShell scripts', 'AWS CLI'],
+      ['AWS Lambda', 'Amazon CloudFront', 'Amazon S3', 'AWS Certificate Manager', 'Amazon Route 53', 'AWS CDK', 'Amazon CloudWatch Logs'],
+      ['Claude', 'PowerShell scripts', 'GitHub Actions', 'AWS CLI'],
     ];
     const visibleCards = (label: string): HTMLElement[] => Array.from(
       fixture.nativeElement.querySelectorAll(`section.card-grid[aria-label="${label} technologies"] mat-card`),
@@ -138,7 +138,7 @@ describe('App', () => {
     expect(backEnd).toHaveLength(0);
     const tools = visibleCards('Tools');
     expect(tools[0].querySelector('mat-icon.technology-icon')?.textContent?.trim()).toBe('smart_toy');
-    expect(tools[0].querySelector('mat-card-content')?.textContent).toContain('agents and templates provided by Adam Combs');
+    expect(tools[0].querySelector('mat-card-content')?.textContent).toContain('starting from the template-0 starter');
     expect(tools[1].querySelector('mat-card-content')?.textContent).toContain('scripts/start-all.ps1');
     tabs[2].click();
     fixture.detectChanges();
@@ -280,7 +280,7 @@ describe('App', () => {
     const links: HTMLAnchorElement[] = Array.from(fixture.nativeElement.querySelectorAll('section.card-grid a.card-link'));
     expect(links[0].getAttribute('href')).toBe('/technologies/angular');
     expect(links[0].querySelector('mat-card mat-card-title')?.textContent?.trim()).toBe('Angular');
-    expect(links[0].querySelector('.card-more')?.textContent).toContain('Angular 21.2');
+    expect(links[0].querySelector('.card-more')?.textContent).toContain('Angular 22.2');
   });
 
   it('opens a technology page from its card and comes back to the same tab', async () => {
